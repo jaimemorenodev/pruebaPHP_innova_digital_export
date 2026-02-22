@@ -1,4 +1,3 @@
   corregir-bug
 * main
   nueva-regla-descuento
-  remotes/origin/main
