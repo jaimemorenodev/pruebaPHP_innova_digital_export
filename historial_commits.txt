@@ -1,0 +1,8 @@
+* 1b1ad52 (HEAD -> main, origin/main) Creación README
+* e0133df Final todo unido
+*   f887da5 Merge tareas 1 y 2 en main
+|\  
+| * d920dbc (nueva-regla-descuento) Tarea 2: nueva regla añadida, 5% descuento adicional
+* | 162dad0 (corregir-bug) Tarea 1: bug corregido, problema cantidades productos
+|/  
+* ba71a55 Primer Commit: prueba-php
